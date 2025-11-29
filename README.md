@@ -1,4 +1,4 @@
-# ✈️ Sistem Manajemen Jadwal Penerbangan (Flight API)
+# Sistem Manajemen Jadwal Penerbangan (Flight API)
 
 **Final Project Backend Development** **Nama:** Nadia Jasmine Aulia  
 **NIM:** 2410511045  
@@ -7,7 +7,7 @@ Aplikasi Backend berbasis RESTful API untuk mengelola jadwal penerbangan. Aplika
 
 ---
 
-## 🌟 Fitur Utama
+## Fitur Utama
 
 1.  **CRUD Lengkap**: Create, Read, Update, Delete data penerbangan.
 2.  **Pencarian & Filter (Query Params)**:
@@ -21,7 +21,7 @@ Aplikasi Backend berbasis RESTful API untuk mengelola jadwal penerbangan. Aplika
 
 ---
 
-## 📂 Struktur Folder (Modular Architecture)
+## Struktur Folder (Modular Architecture)
 
 Project ini menggunakan struktur yang rapi dan *scalable*:
 
