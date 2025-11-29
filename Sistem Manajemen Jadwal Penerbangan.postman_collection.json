@@ -1,0 +1,236 @@
+{
+	"info": {
+		"_postman_id": "b280113b-73f3-4048-8760-d6725360d475",
+		"name": "Sistem Manajemen Jadwal Penerbangan",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49563364",
+		"_collection_link": "https://lyraavg-5955800.postman.co/workspace/Nadia-Jasmine's-Workspace~a71760f6-8411-4456-8979-13ecfc4e25fe/collection/49563364-b280113b-73f3-4048-8760-d6725360d475?action=share&source=collection_link&creator=49563364"
+	},
+	"item": [
+		{
+			"name": "Lihat Semua Jadwal",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/flights",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"flights"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Lihat Jadwal Berdasarkan Airline",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/flights?airline=Garuda",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"flights"
+					],
+					"query": [
+						{
+							"key": "airline",
+							"value": "Garuda"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Lihat Jadwal Berdasarkan Tujuan",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/flights?search=Bali",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"flights"
+					],
+					"query": [
+						{
+							"key": "search",
+							"value": "Bali"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Menambah Data Jadwal Penerbangan",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"flightCode\": \"GA-101\",\r\n    \"airline\": \"Garuda Indonesia\",\r\n    \"destination\": \"Jakarta - Tokyo\",\r\n    \"departureTime\": \"2025-11-29T08:00:00\",\r\n    \"price\": 2000000,\r\n    \"availableSeats\": 30\r\n  }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/flights",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"flights"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Data Jadwal Berdasarkan ID Penerbangan",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"price\": \"1500000\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/flights/LA-303",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"flights",
+						"LA-303"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Hapus Jadwal Penerbangan Berdasarkan ID",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/flights/LA-303",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"flights",
+						"LA-303"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Urut Harga Termahal",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/flights?sortBy=price&order=desc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"flights"
+					],
+					"query": [
+						{
+							"key": "sortBy",
+							"value": "price"
+						},
+						{
+							"key": "order",
+							"value": "desc"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Urut Harga Termurah",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/flights?sortBy=price&order=asc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"flights"
+					],
+					"query": [
+						{
+							"key": "sortBy",
+							"value": "price"
+						},
+						{
+							"key": "order",
+							"value": "asc"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Booking Kursi",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/flights/BA-404/book",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"flights",
+						"BA-404",
+						"book"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
